@@ -1,0 +1,7 @@
+{
+  "name": "voice-tutor",
+  "version": "0.1.0",
+  "description": "Turn an explanation into a narrated, animated tutorial page with a local AI voice (Kokoro), captions, chapters and a transcript. Also reads any text aloud.",
+  "author": { "name": "Nate Simonsen" },
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "voice-tutor",
+  "owner": { "name": "natejsimonsen" },
+  "description": "Narrated tutorial skills for Claude Code",
+  "plugins": [{ "name": "voice-tutor", "source": "./" }]
+}
